@@ -1,0 +1,3 @@
+C:\Users\ohyea\Downloads\Hanger\Hanger\TicTac\TicTac\x64\Debug\TicTac.vcxproj.AssemblyReference.cache
+C:\Users\ohyea\Downloads\Hanger\Hanger\TicTac\TicTac\x64\Debug\TicTac.MyForm.resources
+C:\Users\ohyea\Downloads\Hanger\Hanger\TicTac\TicTac\x64\Debug\TicTac.vcxproj.GenerateResource.cache

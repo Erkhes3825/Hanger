@@ -1,0 +1,29 @@
+﻿  MyForm.cpp
+C:\Users\ohyea\Downloads\Hanger\Hanger\TicTac\MyForm.h(321,21): warning C4566: character represented by universal-character-name '\u6700' cannot be represented in the current code page (1252)
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\ohyea\Downloads\Hanger\Hanger\TicTac\MyForm.h(321,21): warning C4566: character represented by universal-character-name '\u7D42' cannot be represented in the current code page (1252)
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\ohyea\Downloads\Hanger\Hanger\TicTac\MyForm.h(321,21): warning C4566: character represented by universal-character-name '\u30B9' cannot be represented in the current code page (1252)
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\ohyea\Downloads\Hanger\Hanger\TicTac\MyForm.h(321,21): warning C4566: character represented by universal-character-name '\u30B3' cannot be represented in the current code page (1252)
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\ohyea\Downloads\Hanger\Hanger\TicTac\MyForm.h(321,21): warning C4566: character represented by universal-character-name '\u30A2' cannot be represented in the current code page (1252)
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\ohyea\Downloads\Hanger\Hanger\TicTac\MyForm.h(273,25): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\ohyea\Downloads\Hanger\Hanger\TicTac\MyForm.h(274,25): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\ohyea\Downloads\Hanger\Hanger\TicTac\MyForm.h(473,27): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'MyForm.cpp')
+  
+  .NETFramework,Version=v4.7.2.AssemblyAttributes.cpp
+  Generating Code...
+  MyForm.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  TicTac.vcxproj -> C:\Users\ohyea\Downloads\Hanger\Hanger\TicTac\x64\Debug\TicTac.exe

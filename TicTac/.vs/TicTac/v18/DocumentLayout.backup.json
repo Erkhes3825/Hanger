@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\student\\Downloads\\Hanger\\Hanger\\TicTac\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D23B121E-DBDA-917C-B6AF-C0359579E149}|TicTac.vcxproj|C:\\Users\\student\\Downloads\\Hanger\\Hanger\\TicTac\\MyForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D23B121E-DBDA-917C-B6AF-C0359579E149}|TicTac.vcxproj|solutionrelative:MyForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23B121E-DBDA-917C-B6AF-C0359579E149}|TicTac.vcxproj|C:\\Users\\student\\Downloads\\Hanger\\Hanger\\TicTac\\MyForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}|Form",
+      "RelativeMoniker": "D:0:0:{D23B121E-DBDA-917C-B6AF-C0359579E149}|TicTac.vcxproj|solutionrelative:MyForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyForm.h",
+              "DocumentMoniker": "C:\\Users\\student\\Downloads\\Hanger\\Hanger\\TicTac\\MyForm.h",
+              "RelativeDocumentMoniker": "MyForm.h",
+              "ToolTip": "C:\\Users\\student\\Downloads\\Hanger\\Hanger\\TicTac\\MyForm.h",
+              "RelativeToolTip": "MyForm.h",
+              "ViewState": "AgIAAEwDAAAAAAAAAADwv2sDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-05T01:46:16.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyForm.h [\u30C7\u30B6\u30A4\u30F3]",
+              "DocumentMoniker": "C:\\Users\\student\\Downloads\\Hanger\\Hanger\\TicTac\\MyForm.h",
+              "RelativeDocumentMoniker": "MyForm.h",
+              "ToolTip": "C:\\Users\\student\\Downloads\\Hanger\\Hanger\\TicTac\\MyForm.h [\u30C7\u30B6\u30A4\u30F3]",
+              "RelativeToolTip": "MyForm.h [\u30C7\u30B6\u30A4\u30F3]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-05T01:46:12.683Z",
+              "EditorCaption": " [\u30C7\u30B6\u30A4\u30F3]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
